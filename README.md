@@ -1,12 +1,20 @@
-# FastTransfert 🚀
+<p align="center">
+  <img src="assets/logo.png" width="128" alt="Logo FastTransfert">
+</p>
 
-**Partagez vos fichiers simplement, rapidement et en toute sécurité entre tous vos appareils — sans passer par Internet.**
+<h1 align="center">FastTransfert 🚀</h1>
 
-Transfert **direct d'appareil à appareil** sur le réseau local, **chiffré de bout en bout**, avec découverte automatique des appareils à proximité. Applications natives pour **Windows, macOS, Linux et Android**.
+<p align="center">
+  <strong>Partagez vos fichiers simplement, rapidement et en toute sécurité entre tous vos appareils — sans passer par Internet.</strong>
+</p>
 
-[![Dernière version](https://img.shields.io/github/v/release/scannerftl/FastTransfert-releases?label=Derni%C3%A8re%20version&color=00a88e)](https://github.com/scannerftl/FastTransfert-releases/releases/latest)
-[![Plateformes](https://img.shields.io/badge/Plateformes-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-lightgrey.svg)](#-t%C3%A9l%C3%A9chargement)
-[![Licence](https://img.shields.io/badge/Licence-Propri%C3%A9taire%20%E2%80%94%20Tous%20droits%20r%C3%A9serv%C3%A9s-red.svg)](#-licence)
+Transfert **direct d'appareil à appareil** sur le réseau local, **chiffré de bout en bout** (AES‑256‑GCM + ECDH P‑256), avec découverte automatique des appareils à proximité. Applications natives pour **Windows, macOS, Linux et Android**.
+
+<p align="center">
+  <a href="https://github.com/scannerftl/FastTransfert-releases/releases/latest"><img src="https://img.shields.io/github/v/release/scannerftl/FastTransfert-releases?label=Derni%C3%A8re%20version&color=00a88e" alt="Dernière version"></a>
+  <img src="https://img.shields.io/badge/Plateformes-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-lightgrey.svg" alt="Plateformes">
+  <img src="https://img.shields.io/badge/Licence-Propri%C3%A9taire%20%E2%80%94%20Tous%20droits%20r%C3%A9serv%C3%A9s-red.svg" alt="Licence">
+</p>
 
 > **Ce dépôt distribue les versions installables de FastTransfert.** Le code source est privé.
 > Toutes les versions se trouvent dans **[Releases »](https://github.com/scannerftl/FastTransfert-releases/releases/latest)**.
@@ -26,7 +34,123 @@ Rendez-vous sur la **[dernière version](https://github.com/scannerftl/FastTrans
 | **Linux** (Debian / Ubuntu) | `FastTransfert_*_amd64.deb` | `sudo dpkg -i FastTransfert_*_amd64.deb` |
 | **Linux** (portable, toute distro) | `FastTransfert_*_amd64.AppImage` | `chmod +x` puis exécuter |
 | **Android 7.0+** | `FastTransfert_*.apk` | Ouvrez l'APK et autorisez l'installation |
-| **iOS** | *à venir* | Signature Apple Developer en cours |
+| **iOS** | *(à venir)* | Signature Apple Developer en cours |
+
+---
+
+## 🖼️ Aperçu de l'application
+
+Une seule et même expérience, adaptée au desktop et au mobile : thème clair/sombre, navigation fluide, et toutes les fonctions de transfert à portée de main.
+
+### 💻 Version desktop (Windows · macOS · Linux)
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/tableau-de-bord.png" width="420" alt="Tableau de bord"><br>
+      <strong>Tableau de bord</strong><br>Vue d'ensemble et accès rapide à l'envoi et à la réception.
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/pairs.png" width="420" alt="Appareils à proximité"><br>
+      <strong>Appareils à proximité</strong><br>Découverte automatique des pairs présents sur le réseau local.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/navigateur.png" width="420" alt="Navigateur de fichiers"><br>
+      <strong>Navigateur de fichiers</strong><br>Parcourez vos dossiers — et ceux partagés par un autre appareil.
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/file-attente.png" width="420" alt="File d'attente"><br>
+      <strong>File d'attente</strong><br>Suivez la progression des transferts en cours, en temps réel.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/historique.png" width="420" alt="Historique des transferts"><br>
+      <strong>Historique</strong><br>Retrouvez tous vos transferts passés, envoyés comme reçus.
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/stockage.png" width="420" alt="Stockage cloud"><br>
+      <strong>Stockage cloud</strong><br>Emplacements S3, Azure, Google, SFTP, SMB… avec explorateur intégré.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/parametres.png" width="420" alt="Paramètres"><br>
+      <strong>Paramètres</strong><br>Réseau, identité, apparence et options de sécurité.
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/console.png" width="420" alt="Console"><br>
+      <strong>Console</strong><br>Journaux techniques pour le diagnostic et le suivi.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/desktop/apropos.png" width="420" alt="À propos"><br>
+      <strong>À propos</strong><br>Informations sur l'application et la version installée.
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+### 📱 Version mobile (Android)
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/envoyer.jpg" width="230" alt="Envoyer"><br>
+      <strong>Envoyer</strong><br>Choisissez des fichiers et un destinataire.
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/recevoir.jpg" width="230" alt="Recevoir"><br>
+      <strong>Recevoir</strong><br>Acceptez les fichiers entrants en un geste.
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/pairs.jpg" width="230" alt="Appareils à proximité"><br>
+      <strong>Appareils à proximité</strong><br>Pairs détectés automatiquement.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/navigateur.jpg" width="230" alt="Navigateur de fichiers"><br>
+      <strong>Navigateur de fichiers</strong><br>Parcourez fichiers locaux et partagés.
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/file-attente.jpg" width="230" alt="File d'attente"><br>
+      <strong>File d'attente</strong><br>Progression des transferts en direct.
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/historique.jpg" width="230" alt="Historique"><br>
+      <strong>Historique</strong><br>Tous les transferts passés.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/stockage.jpg" width="230" alt="Stockage"><br>
+      <strong>Stockage</strong><br>Emplacements cloud et explorateur.
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/parametres.jpg" width="230" alt="Paramètres"><br>
+      <strong>Paramètres</strong><br>Réseau, apparence et sécurité.
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/menu.jpg" width="230" alt="Menu"><br>
+      <strong>Menu</strong><br>Navigation latérale entre les sections.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/console.jpg" width="230" alt="Console"><br>
+      <strong>Console</strong><br>Journaux techniques sur l'appareil.
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/screenshots/mobile/apropos.jpg" width="230" alt="À propos"><br>
+      <strong>À propos</strong><br>Application et version.
+    </td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ---
 
