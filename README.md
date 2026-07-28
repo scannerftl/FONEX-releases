@@ -2,7 +2,7 @@
   <img src="assets/logo.png" width="128" alt="Logo FastTransfert">
 </p>
 
-<h1 align="center">FastTransfert 🚀</h1>
+<h1 align="center">FastTransfert</h1>
 
 <p align="center">
   <strong>Partagez vos fichiers simplement, rapidement et en toute sécurité entre tous vos appareils — sans passer par Internet.</strong>
