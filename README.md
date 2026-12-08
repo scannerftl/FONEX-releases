@@ -8,13 +8,12 @@ Née en Afrique. Conçue pour le monde.</p>
 **FONEX** réunit dans une même application le partage de fichiers, la messagerie, un réseau social, un studio de diffusion et un assistant vocal. Les données circulent **directement entre les appareils**, chiffrées de bout en bout, sans serveur central et sans dépendre d'Internet.
 
 <p align="center">
-  <a href="https://github.com/scannerftl/FastTransfert-releases/releases/latest"><img src="https://img.shields.io/github/v/release/scannerftl/FastTransfert-releases?label=Derni%C3%A8re%20version&color=1264F5" alt="Dernière version"></a>
+  <a href="https://github.com/scannerftl/FONEX-releases/releases/latest"><img src="https://img.shields.io/github/v/release/scannerftl/FONEX-releases?label=Derni%C3%A8re%20version&color=1264F5" alt="Dernière version"></a>
   <img src="https://img.shields.io/badge/Plateformes-Linux%20%7C%20Android-7C3AED.svg" alt="Plateformes">
   <img src="https://img.shields.io/badge/Licence-Propri%C3%A9taire-lightgrey.svg" alt="Licence">
 </p>
 
 > **Ce dépôt distribue les versions installables.** Le code source est privé.
-> FONEX est le nouveau nom de **FastTransfert**. La version **1.0.0** proposée au téléchargement porte encore l'ancien nom et ne contient que le partage de fichiers ; les autres applications présentées ici arrivent avec la prochaine version.
 
 ## Sommaire
 
@@ -135,13 +134,13 @@ Une régie de diffusion en direct : composer une image à partir de plusieurs so
 
 ## Téléchargement
 
-Rendez-vous sur la **[dernière version](https://github.com/scannerftl/FastTransfert-releases/releases/latest)** et choisissez le fichier qui correspond à votre appareil.
+Rendez-vous sur la **[dernière version](https://github.com/scannerftl/FONEX-releases/releases/latest)** et choisissez le fichier qui correspond à votre appareil.
 
 | Plateforme | État | Fichier |
 |---|---|---|
-| Linux (Debian, Ubuntu) | Disponible | `FastTransfert_1.0.0_amd64.deb` |
-| Linux (portable) | Disponible | `FastTransfert_1.0.0_amd64.AppImage` |
-| Android 7.0 et plus | Disponible | `FastTransfert_1.0.0.apk` |
+| Linux (Debian, Ubuntu) | Disponible | `FONEX_1.0.0_amd64.deb` |
+| Linux (portable) | Disponible | `FONEX_1.0.0_amd64.AppImage` |
+| Android 7.0 et plus | Disponible | `FONEX_1.0.0.apk` |
 | Windows | En préparation | — |
 | macOS | En préparation | — |
 | iOS | À venir | — |
@@ -153,15 +152,15 @@ Rendez-vous sur la **[dernière version](https://github.com/scannerftl/FastTrans
 Paquet Debian ou Ubuntu (dépendance : `libwebkit2gtk-4.1`) :
 
 ```bash
-sudo dpkg -i FastTransfert_1.0.0_amd64.deb
+sudo dpkg -i FONEX_1.0.0_amd64.deb
 sudo apt-get install -f
 ```
 
 AppImage, sans installation :
 
 ```bash
-chmod +x FastTransfert_1.0.0_amd64.AppImage
-./FastTransfert_1.0.0_amd64.AppImage
+chmod +x FONEX_1.0.0_amd64.AppImage
+./FONEX_1.0.0_amd64.AppImage
 ```
 
 Si l'ordinateur est protégé par un pare-feu, autorisez le port **8765** en entrée pour que les autres appareils le voient.
@@ -188,4 +187,4 @@ Ce que l'application traite, garde et transmet est détaillé dans la **[politiq
 
 Ce logiciel n'est pas open source. Aucune autorisation de copier, modifier, distribuer, sous-licencier ou utiliser tout ou partie des binaires ou des ressources n'est accordée sans l'accord écrit préalable de Leonel FOFOU.
 
-Pour signaler un problème, ouvrez une [demande](https://github.com/scannerftl/FastTransfert-releases/issues).
+Pour signaler un problème, ouvrez une [demande](https://github.com/scannerftl/FONEX-releases/issues).

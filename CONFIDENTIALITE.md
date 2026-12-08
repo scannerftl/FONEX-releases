@@ -2,7 +2,7 @@
 
 **Dernière mise à jour : 8 décembre 2026**
 
-FONEX (anciennement FastTransfert, « l'application ») est édité par **Leonel FOFOU** (« nous »).
+FONEX (« l'application ») est édité par **Leonel FOFOU** (« nous »).
 
 **En résumé**
 
