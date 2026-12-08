@@ -15,6 +15,8 @@ Née en Afrique. Conçue pour le monde.</p>
 
 > **Ce dépôt distribue les versions installables.** Le code source est privé.
 
+📄 **[Présentation complète de FONEX (PDF, 45 pages)](FONEX-Presentation.pdf)** : applications, captures, outils d'Arès, sécurité.
+
 ## Sommaire
 
 - [Applications](#applications) — [Transfer](#transfer) · [Chat](#chat) · [Arès](#arès) · [Social](#social) · [Studio](#studio)
