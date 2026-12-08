@@ -98,7 +98,7 @@ Elles sont demandées au moment où une fonction en a besoin. Vous pouvez les re
 
 **Dans l'application** : Arès → Paramètres → **Supprimer mon compte Arès**. L'effacement est immédiat et définitif : compte, mémoire, rappels, données de santé, d'argent et d'école, voix, documents, images et fichiers. Seuls vos compteurs d'utilisation du jour restent, pour éviter les abus ; ils sont effacés à partir du lendemain, lors d'une inscription ou d'une suppression suivante. Votre abonnement en cours est effacé avec le compte. Une empreinte illisible de chaque code d'abonnement déjà utilisé est gardée un an, pour qu'il ne puisse pas resservir. Dans le journal de l'administrateur, les lignes qui vous concernaient restent, mais votre compte y est remplacé par « compte supprimé ». Les journaux techniques et les sauvegardes éventuelles dépendent de l'administrateur.
 
-**Sans l'application** : écrivez à l'administrateur du serveur en donnant votre identifiant FONEX (Arès → Paramètres → Compte) ou, à défaut, votre nom affiché. Pour un serveur que nous administrons, écrivez à **megatim.enterprise@gmail.com** : nous pourrons vous demander de confirmer que le compte est bien le vôtre.
+**Sans l'application** : écrivez à l'administrateur du serveur en donnant votre identifiant FONEX (Arès → Paramètres → Compte) ou, à défaut, votre nom affiché. Pour un serveur que nous administrons, écrivez à **leonelfofou98@gmail.com** : nous pourrons vous demander de confirmer que le compte est bien le vôtre.
 
 ## 7. Vos droits
 
@@ -110,7 +110,7 @@ FONEX ne s'adresse pas spécialement aux enfants, et la fonction Rencontre est r
 
 ## 9. Contact et modifications
 
-Pour toute question ou demande : **megatim.enterprise@gmail.com**
+Pour toute question ou demande : **leonelfofou98@gmail.com**
 
 Cette politique peut évoluer ; la date en haut de page indique la dernière version.
 
