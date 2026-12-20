@@ -1,13 +1,13 @@
 # Politique de confidentialité de FONEX
 
-**Dernière mise à jour : 8 décembre 2026**
+**Dernière mise à jour : 19 décembre 2026**
 
 FONEX (« l'application ») est édité par **Leonel FOFOU** (« nous »).
 
 **En résumé**
 
 - Transferts, messages et appels vont d'un appareil à l'autre et sont chiffrés. Nous n'y avons pas accès.
-- Pas de publicité, pas de mesure d'audience, pas de revente de données.
+- Pas de publicité, pas de revente de données. Seule l'application **TV** compte, sans savoir qui vous êtes, combien de personnes regardent chaque chaîne (section 3).
 - L'assistant **Arès** est facultatif. Si vous l'utilisez, ce que vous lui dites passe par un serveur Arès et par un service d'intelligence artificielle (section 3).
 - Ce que vous publiez dans Social et dans les chaînes est public (section 2).
 
@@ -30,6 +30,9 @@ L'application ne participe pas à la sauvegarde Android dans votre compte Google
 | Rencontre, si vous vous rendez visible | Nom, emoji, recherche et sexe si vous l'indiquez. En mode anonyme, votre nom n'est pas envoyé avec cette annonce, mais il reste visible par la découverte sur votre réseau local | Les personnes proches, par Wi-Fi ou Bluetooth |
 | Social et chaînes | Profil, publications, « J'aime », signés mais **non chiffrés** | Tous les appareils du réseau maillé |
 | Studio | L'image et le son que vous diffusez | Votre réseau local et les plateformes que vous choisissez (YouTube, Facebook, TikTok…), selon leurs propres règles |
+| Studio, annonces publiques | Le nom de votre chaîne, le nom et l'heure de vos émissions à venir (un interrupteur de l'écran Programmation coupe cette annonce) ; la question et les réponses d'un sondage que vous lancez, puis ses résultats. Signés mais **non chiffrés** | Tous les appareils du réseau maillé |
+| Studio, questions et votes | Le texte de votre question ou votre vote, chiffrés de bout en bout. Les appareils relais ne peuvent pas les lire. La chaîne connaît l'appareil qui les envoie | La chaîne que vous regardez |
+| Studio, télécommande et conversion | Le code de la télécommande et les ordres envoyés ; le fichier PowerPoint que vous confiez à un ordinateur et le PDF qu'il renvoie. Chiffrés de bout en bout. L'ordinateur choisi lit le fichier pour le convertir | L'appareil que vous choisissez |
 
 Un message, un fichier ou une publication déjà reçu par un autre appareil peut y rester, même si vous le supprimez chez vous.
 
@@ -65,6 +68,18 @@ Le serveur n'enregistre pas le fil de vos discussions avec Arès.
 - **Intelligence artificielle** : vos messages, les photos à lire, votre voix, ce qu'Arès a retenu de vous et les résultats de ses outils sont envoyés au fournisseur choisi par l'administrateur : Google (Gemini), OpenAI, Anthropic, OpenRouter, Groq ou ElevenLabs. En conversation vocale, votre appareil communique directement avec lui. Si vous demandez à Arès de lire vos messages FONEX à voix haute, leur contenu lui est aussi transmis. Chaque fournisseur applique ses propres règles de conservation et d'utilisation, et peut se trouver hors de votre pays.
 - **Recherche d'informations** : pour la météo, les cartes, les actualités, le sport ou les cours, le serveur envoie votre recherche (par exemple une ville), sans votre nom ni votre identifiant, à des services comme Open-Meteo, OpenStreetMap, Google Actualités, Wikipédia, ESPN, Open Food Facts et Open Prices, Himalayas (emplois) ou ROR (universités).
 - **Contenus affichés** : les cartes, vidéos YouTube, radios, chaînes de télévision, podcasts et certaines images sont chargés directement par votre appareil. Ces services voient votre adresse IP.
+
+### Application TV
+
+L'application TV, même sans compte Arès, demande la liste des chaînes au serveur Arès. Les chaînes elles-mêmes sont chargées directement depuis leurs propres serveurs, qui voient votre adresse IP.
+
+Pour mesurer l'audience, l'application envoie au serveur Arès, pendant que l'image passe : la chaîne regardée, au début puis chaque minute, et le temps regardé. Elle y joint un numéro tiré au hasard à l'installation, sans lien avec votre identité FONEX ni avec un compte Arès, et un numéro tiré au hasard à chaque lecture.
+
+Le serveur n'enregistre ni ce numéro, ni votre adresse IP, ni votre pays. Il garde seulement une empreinte de ce numéro calculée avec une clé qui change chaque jour. Il peut ainsi compter les spectateurs distincts d'une journée, mais pas vous suivre d'un jour à l'autre. Ces empreintes et ces clés sont effacées au bout de deux jours.
+
+Le nombre de personnes qui regardent une chaîne en ce moment peut s'afficher sur l'image, pour tous ses spectateurs : c'est un simple nombre, qui ne dit rien de qui regarde.
+
+Ne restent ensuite que des totaux par chaîne : spectateurs, lectures, temps regardé et pic de spectateurs, par jour et, pendant 8 jours, par heure. L'administrateur du serveur les consulte dans sa console. La télévision d'Arès fait la même mesure. Désinstaller l'application efface le numéro tiré au hasard.
 
 ## 4. Votre position
 
